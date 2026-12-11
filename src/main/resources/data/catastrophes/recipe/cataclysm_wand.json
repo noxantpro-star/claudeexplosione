@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "  N",
+    " S ",
+    "S  "
+  ],
+  "result": {
+    "id": "catastrophes:cataclysm_wand",
+    "count": 1
+  }
+}

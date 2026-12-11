@@ -1,0 +1,1 @@
+Drop your PNG textures into config/cataclysm/textures/ (see README). Files placed here are baked into the jar.
